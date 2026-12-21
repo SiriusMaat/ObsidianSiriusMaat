@@ -1,0 +1,17 @@
+---
+tags:
+  - Citée
+---
+> *« Les eaux changent, les nénuphars bougent, et ton voisin peut être un autre demain. »*
+
+#### Géographie
+La Mera'Vocava est un lac titanesque de 2 600 km², dont les eaux alimentent le fleuve Vocava, qui se jette ensuite dans [[Tar'Amarynthe]] et son détroit maritime. Le lac est nourri par les artefacts connus sous le nom des [[Glandes Lacrymales d'Ashararna]], une paire capable de provoquer la pluie, actuellement en possession d’un Crabb Mixte [[Arcanis]] et Aquaan, [[Aoon'Ron Vomatar]]. Les courants du lac sont larges et profonds, ponctués de marais flottants et d’îlots de nénuphars mobiles, qui dérivent selon les vents et les fluctuations des eaux. Cette dynamique rend la navigation et l’installation des communautés complexes et exige une connaissance approfondie du lac pour survivre et prospérer.  
+#### Population
+La population est principalement constituée de Crabbs [[Aquaans]], estimée à environ 15 000 individus. Les habitants vivent dans des communautés flottantes ou semi-aquatiques, organisées pour coordonner pêche, commerce et déplacements. Certaines maisons sont perchées sur des montures poisson-chat gigantesques, capables de transporter plusieurs familles. Chaque communauté s’adapte en permanence aux déplacements des nénuphars, ce qui fait que le voisinage immédiat de chaque maison peut changer du jour au lendemain.  
+#### Architecture et Habitat
+Les habitations flottantes de la Mera'Vocava sont modulables et mobiles, conçues pour suivre les nénuphars géants qui constituent la trame du lac. Les montures aquatiques servent à la fois de transport et de résidence temporaire, tandis que les pôles communautaires flottants accueillent marchés, lieux de fête et assemblées sociales. Les habitants utilisent également des plateformes amarrées aux racines des nénuphars pour sécuriser leurs habitations et leurs ressources, et modulent leur position selon les besoins du lac et des alliances entre communautés.  
+#### Culture et Société
+La vie culturelle du lac est centrée sur les cycles aquatiques et les migrations des créatures locales. Les fêtes et festivals sont fréquents, célébrant les migrations, les récoltes et la richesse aquatique. La population se montre très peu enthousiaste à l’idée de guerre et privilégie la mobilité, la dissimulation et la connaissance du lac pour se défendre. Les communautés coopèrent étroitement pour la pêche, la surveillance et les déplacements, avec une organisation défensive centrée sur la fluidité et la mobilité plutôt que la confrontation directe. Au cas d'une attaque, les habitants sont préparés à immigrer vers [[Tar'Amarynthe]]. Mais ils ont foi en la déesse [[Ashararna]], et sont certains qu'ils vivront en paix tant qu'Ashararna se lamentera.
+
+#### Sécurité et Conflits
+Les habitants de Mera'Vocava bénéficient d’une protection indirecte grâce à l’occupation des Géants de [Cire-Pupe](obsidian://open?vault=Sirius'Mat&file=R%C3%A9gion%20de%20Hell-Whims%2FCire-Pupe) sur d’autres fronts, notamment contre le [[Manarier]]. Leur infrastructure flottante rend tout assaut direct extrêmement difficile : les maisons et montures peuvent se déplacer, se dissimuler ou créer des itinéraires imprévisibles pour un ennemi. La défense repose entièrement sur la connaissance intime du lac, de ses marais et des nénuphars dérivants, ainsi que sur l’adaptation constante des communautés aux caprices de l’eau et aux menaces extérieures.  
